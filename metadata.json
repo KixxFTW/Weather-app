@@ -1,0 +1,5 @@
+{
+  "name": "KWeather app",
+  "description": "An eye-catching weather application that uses the Gemini API to fetch and describe weather conditions for any city.",
+  "requestFramePermissions": []
+}
